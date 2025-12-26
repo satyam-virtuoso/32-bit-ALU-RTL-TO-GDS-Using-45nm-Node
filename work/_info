@@ -9,46 +9,46 @@ z2
 cModel Technology
 dC:/intelFPGA_lite/18.0/Zoho Setu RiscV
 vALU
-!s110 1766592133
+Z0 !s110 1766771070
 !i10b 1
-!s100 H[7oSWCV>Zz4DQ3cF:WSS3
-I:Z2SJ@L]lZJemIFkeIAjo3
-Z0 VDg1SIo80bB@j0V0VzS_@n1
-Z1 dC:/intelFPGA_lite/18.0/8bit ALU rtl to gds
-w1766592111
-8C:\intelFPGA_lite\18.0\8bit ALU rtl to gds\ALU.v
-FC:\intelFPGA_lite\18.0\8bit ALU rtl to gds\ALU.v
-L0 1
-Z2 OV;L;10.5b;63
+!s100 GDR_Gh?K<na=SFP?=D9M00
+I7>=HhhIL<m0oK5K<XU5<X0
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dC:/intelFPGA_lite/18.0/8bit ALU rtl to gds
+w1766770722
+8C:/intelFPGA_lite/18.0/8bit ALU rtl to gds/ALU.v
+FC:/intelFPGA_lite/18.0/8bit ALU rtl to gds/ALU.v
+L0 2
+Z3 OV;L;10.5b;63
 r1
 !s85 0
 31
-!s108 1766592132.000000
-!s107 C:\intelFPGA_lite\18.0\8bit ALU rtl to gds\ALU.v|
-!s90 -reportprogress|300|-work|work|-stats=none|C:\intelFPGA_lite\18.0\8bit ALU rtl to gds\ALU.v|
+Z4 !s108 1766771070.000000
+!s107 C:/intelFPGA_lite/18.0/8bit ALU rtl to gds/ALU.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA_lite/18.0/8bit ALU rtl to gds/ALU.v|
 !i113 1
-Z3 o-work work
-Z4 tCvgOpt 0
+Z5 o-work work
+Z6 tCvgOpt 0
 n@a@l@u
 vALU_tb
-!s110 1766768170
-!i10b 1
-!s100 ^fPb;<b12iY^L92jLdM5c3
-IVj:;Y>ce91abI5XoALQd72
 R0
+!i10b 1
+!s100 PZBafJc1NMP;cN4LLMfn^0
+ILAPQ`91W;AQ@gGAM_kC?b2
 R1
-w1766591467
+R2
+w1766771062
 8C:/intelFPGA_lite/18.0/8bit ALU rtl to gds/ALU_tb.v
 FC:/intelFPGA_lite/18.0/8bit ALU rtl to gds/ALU_tb.v
 L0 1
-R2
+R3
 r1
 !s85 0
 31
-!s108 1766768169.000000
+R4
 !s107 C:/intelFPGA_lite/18.0/8bit ALU rtl to gds/ALU_tb.v|
 !s90 -reportprogress|300|-work|work|-stats=none|C:/intelFPGA_lite/18.0/8bit ALU rtl to gds/ALU_tb.v|
 !i113 1
-R3
-R4
+R5
+R6
 n@a@l@u_tb

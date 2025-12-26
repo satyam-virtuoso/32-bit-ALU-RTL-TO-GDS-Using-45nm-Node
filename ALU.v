@@ -26,7 +26,7 @@ A_s2<=A_s1;
 B_s2<=B_s1;
 op_s2<=op_s1;
 
-case(op_s1):
+case(op_s1)
 4'b0000: result_s2 <= A_s1 + B_s1;  // ADD
 4'b0001: result_s2 <= A_s1 - B_s1;  // SUB
 4'b0100: result_s2 <= A_s1 & B_s1;  // AND
@@ -44,19 +44,22 @@ reg [3:0]op_s3;
 reg [63:0]result_s3;
 always @(posedge clk) begin
 op_s3<=op_s2;
+result_s3<=result_s2;
 
 case(op_s2)
 4'b0010: begin // Multiplication
-result_s3 = A_s2 * B_s2;
+result_s3<= A_s2 * B_s2;
+end
+4'b0011: begin // Division
+if (B_s2 != 0) result_s3<= A_s2/ B_s2;
+else result_s3<=64'b0;
+end
+endcase
 end
 
-4'b0011: begin // Division
-if (B_s2 != 0) begin
-result_s3 = A_s2/ B_s2;
-end 
-else result_s3=64'b0;
-default: result_s3 = 0;
-endcase
+//stage 4: output stage
+always @(posedge clk) begin
+result<=result_s3;
 end
 assign carry=result[32];
 

@@ -13,7 +13,7 @@ forever #5 clk=~clk;
 end
 
 initial begin
-A = 8'd10; B = 8'd5; 
+A = 32'd10; B = 32'd5; 
 Opcode = 4'b0000; #10;// Test Addition
 Opcode = 4'b0001; #10;// Test Subtraction
 Opcode = 4'b0100; #10;// Test AND  
