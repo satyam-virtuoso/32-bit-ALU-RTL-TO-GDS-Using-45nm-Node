@@ -1,3 +1,4 @@
+//i have made 5 stages for this project to reduce slack
 module ALU(A,B,clk,Opcode,result,carry);
 input clk;
 input [31:0]A,B;
@@ -5,7 +6,25 @@ input [3:0]Opcode;
 output carry;
 output reg [63:0]result;
 
-assign carry=result[32];
+//stage 1: input stage
+reg [31:0]A_s1,B_s1;
+reg [3:0]op_s1;
+
+always @(posedge clk)begin
+A_s1<=A;
+B_s1<=B;
+op_s1<=Opcode;
+end
+
+//stafe 2: small operation stage
+reg [31:0]A_s1,B_s1;
+reg [3:0]op_s1;
+reg [63:0]result_s2;
+
+always @(posedge clk) begin
+
+end
+
 always @(posedge clk) begin
 case(Opcode)
 4'b0000: begin // Addition
@@ -57,5 +76,6 @@ result = 0;
 end
 endcase
 end
+assign carry=result[32];
 
 endmodule
