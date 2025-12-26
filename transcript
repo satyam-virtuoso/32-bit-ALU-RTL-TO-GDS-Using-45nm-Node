@@ -71,3 +71,5 @@ run
 #    Time: 50 ps  Iteration: 0  Instance: /ALU_tb
 # 1
 # Break in Module ALU_tb at C:/intelFPGA_lite/18.0/8bit ALU rtl to gds/ALU_tb.v line 22
+# End time: 01:54:06 on Dec 27,2025, Elapsed time: 2:39:23
+# Errors: 0, Warnings: 0
