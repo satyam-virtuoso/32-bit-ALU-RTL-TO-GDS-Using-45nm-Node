@@ -19,6 +19,7 @@ Opcode = 4'b0001; #10;// Test Subtraction
 Opcode = 4'b0100; #10;// Test AND  
 Opcode = 4'b0101; #10;// Test OR
 Opcode = 4'b1000; #10;// Test Left Shift
+#40;
 $finish;
 end
 endmodule

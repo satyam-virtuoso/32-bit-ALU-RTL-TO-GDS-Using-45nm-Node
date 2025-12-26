@@ -44,6 +44,7 @@ reg [3:0]op_s3;
 reg [63:0]result_s3;
 always @(posedge clk) begin
 op_s3<=op_s2;
+result_s3<=result_s2;
 
 case(op_s2)
 4'b0010: begin // Multiplication
@@ -53,7 +54,6 @@ end
 if (B_s2 != 0) result_s3<= A_s2/ B_s2;
 else result_s3<=64'b0;
 end
-default: result_s3<= 0;
 endcase
 end
 
