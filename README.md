@@ -1,6 +1,6 @@
 # 32-bit ALU RTL to GDS Using 45nm Node
 
-This repository presents a **complete RTL-to-GDS implementation** of a **32-bit Arithmetic Logic Unit (ALU)** using an **open-source VLSI toolchain** and the **Nangate 45nm standard cell library**.  
+This repository contains **complete RTL-to-GDS implementation** of a **32-bit Arithmetic Logic Unit (ALU)** using an **open-source VLSI toolchain** and the **Nangate 45nm standard cell library**.  
 
 The project covers **front-end synthesis, static timing analysis (Pre-STA & Post-STA), power analysis, physical design, and final GDS generation**.
 
@@ -104,27 +104,30 @@ Global and detailed routing were completed successfully for the design.
 - Antenna violations checked and repaired
 
 ###  Physical Design & Layout Views
-
 ####  Final Layout
-![Final Layout](rtl%20to%20gds%20resource/GDS/finallayout.png)
+<img src="rtl%20to%20gds%20resource/GDS/finallayout.png" alt="Final Layout" height="900" style="max-width:70%;"/>
+
+---
 
 ####  Placement Density
-![Placement Density](rtl%20to%20gds%20resource/GDS/Placement%20density.png)
+<img src="rtl%20to%20gds%20resource/GDS/Placement%20density.png" alt="Placement Density" height="900" style="max-width:70%;"/>
 
 ---
 
 ####  Clock Tree Synthesis (CTS)
-![CTS](rtl%20to%20gds%20resource/GDS/CTS.png)
+<img src="rtl%20to%20gds%20resource/GDS/CTS.png" alt="CTS" height="900" style="max-width:70%;"/>
 
 ---
 
 ####  Routing Congestion
-![Routing Congestion](rtl%20to%20gds%20resource/GDS/Routing%20congestion.png)
+<img src="rtl%20to%20gds%20resource/GDS/Routing%20congestion.png" alt="Routing Congestion" height="900" style="max-width:70%;"/>
 
 ---
 
 ####  Power Density
-![Power Density](rtl%20to%20gds%20resource/GDS/Power%20Density.png)
+<img src="rtl%20to%20gds%20resource/GDS/Power%20Density.png" alt="Power Density" height="900" style="max-width:70%;"/>
+
+
 
 ---
 
